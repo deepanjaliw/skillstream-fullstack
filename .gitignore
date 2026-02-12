@@ -1,0 +1,15 @@
+# IntelliJ
+.idea/
+
+# Backend
+backend/target/
+backend/.mvn/
+
+# Frontend
+frontend/node_modules/
+
+# Environment
+.env
+
+# OS
+.DS_Store
